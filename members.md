@@ -1,0 +1,3 @@
+# Üzvlər
+
+Tək işlədiyim üçün hələlik təkcə mən varam: Yusif (`@yusifdvlpr`). Team Lead və digər 4 developer rolunun hamısını özüm götürdüm.
